@@ -1,0 +1,15 @@
+-------ARRAY-------
+1. Array indexing (arr[i])
+2. Pointer declaration (int *p)
+3. Pointer arithmetic (p + 2, p++)
+4. Dereferencing (*p)
+5. Pointer indexing (p[2])
+6. Array boundary conditions
+7. Traversing arrays using for loops
+8. Sum and average of array elements
+9. Printing an array in reverse order
+10. Reversing an array in place
+11. Finding the largest and smallest elements
+12. Sorting an array – Bubble Sort
+13. Nested for loops
+14. Understanding loop conditions in sorting
